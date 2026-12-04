@@ -12,3 +12,7 @@ restream-hud-lowram-linux
 Antigravity-x64.exe
 .DS_Store
 Thumbs.db
+
+# bloqueados automaticamente (sensiveis/binarios)
+.agents/rules/token-saver.md
+.gemini/rules/token-saver.md
